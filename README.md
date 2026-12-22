@@ -105,7 +105,7 @@ CI fails a pushed tag that does not match the manifest.
 
 ## License
 
-AGPL-3.0. See [LICENSE](LICENSE).
+Licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE): MIT-style terms for everyone except Anthropic, PBC; see [the-shop/mitnc](https://github.com/the-shop/mitnc).
 
 ## Security
 
@@ -139,7 +139,7 @@ three.
 | `examples/listener.mjs` | The reference host |
 | `PROTOCOL.md` | The wire protocol |
 | `PLAN.md` | The design plan the build started from |
-| `LICENSE` | AGPL-3.0 |
+| `LICENSE` | MITNC-1.0 |
 
 ## Development
 
